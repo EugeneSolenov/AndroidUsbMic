@@ -1,0 +1,14 @@
+#!/sbin/sh
+#################
+# Initialization
+#################
+umask 022
+ui_print() { echo "$1"; }
+OUTFD=$2
+ZIPFILE=$3
+MODPATH=/data/adb/modules_update/usb_mic_uac2_fix
+mkdir -p "$MODPATH"
+unzip -o "$ZIPFILE" 'module.prop' 'service.sh' 'uac2_winfix.ko' -d "$MODPATH" >&2
+chmod 0644 "$MODPATH/module.prop" "$MODPATH/uac2_winfix.ko"
+chmod 0755 "$MODPATH/service.sh"
+ui_print "- USB Mic UAC2 Windows Fix installed!"

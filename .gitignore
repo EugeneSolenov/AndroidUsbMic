@@ -1,0 +1,12 @@
+.gradle/
+.kotlin/
+local.properties
+app/build/
+build/
+*.iml
+.idea/
+.DS_Store
+native/uac1_ffs
+native/uac1_ffs.c
+USB-Mic.apk
+usb_mic_uac2_fix_magisk.zip
